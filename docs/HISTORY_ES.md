@@ -2,7 +2,7 @@
 <h1 align="center">Pixel Sprite Monster Generator</h1>
 <p align="center">Monstruos procedurales para Godot 4.7, reutilizables como sprites PNG.</p>
 
-[English](README.md) · **Español** · [Validación](https://github.com/sempitern0/pixel-sprite-monster-generator/actions)
+[English](README.md) · **Español** · [Validación](https://github.com/thirteenthseat/pixel-sprite-monster-generator/actions)
 
 Genera siluetas, colores y movimiento opcional por grupos de píxeles sin dibujar
 cada criatura. Es una adaptación a Godot del
@@ -102,10 +102,10 @@ en Linux no certifican el comportamiento de hardware Windows, macOS o móvil.
 ![Ejemplos de monstruos animados](images/animated_showcase.gif)
 
 Algoritmos originales de [Deep-Fold](https://github.com/Deep-Fold). Adaptación a
-Godot mantenida por [sempitern0](https://github.com/sempitern0). Consulta
+Godot mantenida por [Thirteenth Seat](https://github.com/thirteenthseat). Consulta
 [LICENSE](LICENSE) y conserva las atribuciones aplicables al redistribuir.
 
-[Comunica un problema](https://github.com/sempitern0/pixel-sprite-monster-generator/issues)
+[Comunica un problema](https://github.com/thirteenthseat/pixel-sprite-monster-generator/issues)
 con semilla, ajustes, versión de Godot y plataforma.
 
 ## Familias anatómicas

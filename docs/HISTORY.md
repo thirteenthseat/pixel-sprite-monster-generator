@@ -2,7 +2,7 @@
 <h1 align="center">Pixel Sprite Monster Generator</h1>
 <p align="center">Generate varied pixel monsters in Godot 4.7, then reuse them as PNG sprites.</p>
 
-**English** · [Español](README_ES.md) · [Validation](https://github.com/sempitern0/pixel-sprite-monster-generator/actions)
+**English** · [Español](README_ES.md) · [Validation](https://github.com/thirteenthseat/pixel-sprite-monster-generator/actions)
 
 Build monster silhouettes, colors and optional animated cell groups without drawing
 each creature by hand. This is a Godot port of
@@ -101,10 +101,10 @@ Linux automated tests do not certify Windows, macOS or mobile hardware behavior.
 ![Animated monster examples](images/animated_showcase.gif)
 
 Original visual algorithms by [Deep-Fold](https://github.com/Deep-Fold).
-Godot port maintained by [sempitern0](https://github.com/sempitern0).
+Godot port maintained by [Thirteenth Seat](https://github.com/thirteenthseat).
 See [LICENSE](LICENSE) and preserve applicable attribution when redistributing.
 
-[Report a problem](https://github.com/sempitern0/pixel-sprite-monster-generator/issues)
+[Report a problem](https://github.com/thirteenthseat/pixel-sprite-monster-generator/issues)
 with your seed, settings, Godot version and platform.
 
 ## Anatomy families
